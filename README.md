@@ -31,15 +31,6 @@
 - CI/CD Automation
 - Linux Administration
 
-🌱 Currently Learning
-
-- Kubernetes
-- Terraform
-- Docker
-- GitHub Actions
-- Advanced Jenkins
-- AWS DevOps
-
 🎯 Goal
 
 To become a Professional DevOps Engineer capable of designing scalable cloud infrastructure and automating software delivery pipelines.
@@ -198,31 +189,9 @@ To become a Professional DevOps Engineer capable of designing scalable cloud inf
 
 ---
 
-# 🎯 Currently Exploring
-
-🌱 Kubernetes
-🌱 Terraform
-🌱 GitHub Actions
-🌱 Advanced Docker
-🌱 AWS DevOps
-🌱 Monitoring Tools
-
----
-
 # 📚 Learning Never Stops
 
 > "The beautiful thing about technology is that there is always something new to learn."
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ranu-001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranu-001&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
 ---
 
 # 🔥 GitHub Streak
@@ -234,7 +203,6 @@ To become a Professional DevOps Engineer capable of designing scalable cloud inf
 </div>
 
 ---
-
 
 # 📈 Contribution Graph
 
@@ -264,28 +232,6 @@ To become a Professional DevOps Engineer capable of designing scalable cloud inf
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ranu-001&theme=tokyonight"/>
 
 </div>
----
-
-# 📊 Productivity Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ranu-001&theme=tokyonight"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ranu-001&theme=tokyonight&utcOffset=5.5"/>
-
-</div>
-
----
-
-# 💡 Daily Motivation
-
-<div align="center">
-
-> **"Small commits every day lead to big achievements tomorrow."**
-
-</div>
-
 ---
 
 # 🚀 GitHub Highlights
@@ -389,54 +335,11 @@ https://github.com/ranu00-1/jenkins_task
 
 💻 Strong foundation in Java and Spring Boot
 
-# 🗺️ DevOps Learning Roadmap
-
-```text
-Linux
-   │
-   ▼
-Git & GitHub
-   │
-   ▼
-Maven
-   │
-   ▼
-Jenkins
-   │
-   ▼
-Docker
-   │
-   ▼
-Kubernetes
-   │
-   ▼
-Terraform
-   │
-   ▼
-AWS Cloud
-   │
-   ▼
-Monitoring
-   │
-   ▼
-Production CI/CD
-```
-
-# 📚 Currently Learning
-
-🌱 Jenkins Pipelines
-🌱 Docker
-🌱 Kubernetes
-🌱 Terraform
-🌱 AWS DevOps
-🌱 Shell Scripting
-🌱 Monitoring Tools
-
-
 # 💡 My Philosophy
 
 > **"Every project I build is an opportunity to learn, improve, and become a better engineer."**
-> 
+
+
 # 🌐 Let's Connect
 
 <div align="center">
@@ -479,23 +382,6 @@ Production CI/CD
 
 </div>
 
-
-
-# 🚀 2026 Mission
-
-✅ Become a Professional DevOps Engineer
-
-✅ Master Docker & Kubernetes
-
-✅ Build Production CI/CD Pipelines
-
-✅ Achieve AWS Certifications
-
-✅ Contribute to Open Source
-
-✅ Solve Real-World Problems with Automation
-
----
 
 # ☕ Thanks for Visiting
 
