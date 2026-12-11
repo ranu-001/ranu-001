@@ -1,16 +1,17 @@
+
 <div align="center">
 
 # 👋 Hello, I'm Ranjita Vaddebail
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=30&pause=1000&color=00BFFF&center=true&vCenter=true&random=false&width=850&lines=Aspiring+Software+Developer;DevOps+Engineer;AWS+%7C+Docker+%7C+Jenkins;CI%2FCD+Pipeline+Builder;Always+Learning+New+Technologies+🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=850&lines=DevOps+Engineer+Intern;Java+Full+Stack+Developer;Cloud+%26+Infrastructure+Enthusiast;CI%2FCD+%26+Infrastructure+Automation;Observability+Engineering"/>
 
 <br>
 
 <img src="https://komarev.com/ghpvc/?username=ranu-001&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
 
-<img src="https://img.shields.io/github/followers/ranu-001E?logo=github&style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/ranu-001?logo=github&style=for-the-badge"/>
 
-<img src="https://img.shields.io/github/stars/ranu001?affiliations=OWNER&style=for-the-badge"/>
+<img src="https://img.shields.io/github/stars/ranu-001?affiliations=OWNER&style=for-the-badge"/>
 
 </div>
 
@@ -18,327 +19,190 @@
 
 # 💫 About Me
 
-<img align="right" width="350" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
-🎓 Computer Science Engineering Graduate
-💯 CGPA-9.03
+<img align="right" width="300" src="./assets/girl-coding.gif" alt="Girl coding animation"/>
 
+I am a **DevOps Engineer Intern and Java Full Stack Developer**, with a Bachelor's degree in Computer Science and Engineering and a CGPA of **9.03/10**.
 
+I have hands-on experience in CI/CD automation, containerization, Kubernetes orchestration, AWS cloud infrastructure, Linux administration, and microservices deployment.
 
-💻 Passionate about
-- Java Fullsack Development
-- DevOps Engineering
-- Cloud Computing
-- CI/CD Automation
-- Linux Administration
+My development background includes Java, Spring Boot, REST APIs, frontend development, and database integration, enabling me to understand the complete software development and deployment lifecycle.
 
-🎯 Goal
+I work with Docker, Jenkins, Kubernetes, Nginx, Terraform, Ansible, and Linux to automate workflows, manage infrastructure, and troubleshoot application deployments.
 
-To become a Professional DevOps Engineer capable of designing scalable cloud infrastructure and automating software delivery pipelines.
+Currently, I am expanding my knowledge in **Observability Engineering**, focusing on Grafana LGTM Stack, OpenTelemetry, distributed tracing, centralized logging, and metrics monitoring.
 
----
+I am passionate about building secure, scalable, reliable, and observable systems while continuously improving my technical expertise.
 
-## 🚀 What I'm Working On
+<br clear="both"/>
 
-✔ Building CI/CD Pipelines
-
-✔ Dockerizing Java Applications
-
-✔ Deploying Applications on AWS EC2
-
-✔ Learning Kubernetes
-
-✔ Automating Build & Deployment
-
-✔ Improving Linux Administration Skills
-
----
-
-## 📫 Reach Me
-
-<p align="left">
-
-<a href="https://www.linkedin.com/in/ranjita-vaddebail-9a663a352">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-</a>
-
-<a href="mailto:ranjitavaddebail001@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
-</a>
-
-<a href="https://github.com/ranu-001">
-<img src="https://skillicons.dev/icons?i=github" height="45"/>
-</a>
-
-</p>
-
----
-
-> **"Success in DevOps is not about writing more code; it's about delivering better software faster."**
 ---
 
 # 🛠️ Tech Stack
 
+<table>
+
+<tr>
+<td><b>💻 Programming Languages</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=java,python,js,c"/>
+</td>
+</tr>
+
+<tr>
+<td><b>🎨 Frontend Development</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=html,css,react"/>
+</td>
+</tr>
+
+<tr>
+<td><b>🌱 Backend Development</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=spring,nodejs"/>
+</td>
+</tr>
+
+<tr>
+<td><b>🗄️ Databases</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mysql,redis,mongodb"/>
+</td>
+</tr>
+
+<tr>
+<td><b>☁️ Cloud Computing</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=aws"/>
+</td>
+</tr>
+
+<tr>
+<td><b>⚙️ CI/CD & Build Automation</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=jenkins,maven,bash"/>
+</td>
+</tr>
+
+<tr>
+<td><b>🐳 Containerization & Orchestration</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes"/>
+</td>
+</tr>
+
+<tr>
+<td><b>🏗️ Infrastructure as Code</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=terraform,ansible"/>
+</td>
+</tr>
+
+<tr>
+<td><b>🌐 Web Servers & Reverse Proxy</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=nginx"/>
+</td>
+</tr>
+
+<tr>
+<td><b>📊 Monitoring & Observability</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana"/>
+</td>
+</tr>
+
+<tr>
+<td><b>🔄 Version Control</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab"/>
+</td>
+</tr>
+
+<tr>
+<td><b>💻 Operating Systems</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows"/>
+</td>
+</tr>
+
+<tr>
+<td><b>🧰 Tools & IDEs</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=vscode,eclipse,idea,postman"/>
+</td>
+</tr>
+
+</table>
+
+---
+
+# 📊 Currently Exploring
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Grafana_Loki-F4B400?style=for-the-badge&logo=grafana&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Grafana_Tempo-8B5CF6?style=for-the-badge&logo=grafana&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Grafana_Mimir-22A06B?style=for-the-badge&logo=grafana&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Grafana_Alloy-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Node_Exporter-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
+
+</p>
+
+- Observability Engineering
+- Distributed Tracing
+- Centralized Logging and Metrics Monitoring
+- OpenTelemetry Instrumentation and Collector
+- Application Performance Monitoring
+
+---
+
+# 💼 Professional Experience
+
+### ⚙️ DevOps Engineer Intern | SandLogic Technologies
+
+- CI/CD pipeline automation using Jenkins.
+- Application containerization and microservices deployment.
+- Docker Compose and Kubernetes orchestration.
+- Linux administration and infrastructure troubleshooting.
+- Nginx reverse proxy and service networking.
+- Cloud infrastructure and application deployment.
+- Exploring observability and monitoring solutions.
+
+### 💻 Java Full Stack Developer Intern
+
+- Full Stack application development using Java and Spring Boot.
+- REST API development and database integration.
+- Frontend and backend application development.
+- Version control using Git and GitHub.
+
+---
+
+# 🐍 Contribution Activity
+
 <div align="center">
 
-## 💻 Programming Languages
+<picture>
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,html,css" />
-</p>
+<source media="(prefers-color-scheme: dark)"
+srcset="https://raw.githubusercontent.com/ranu-001/ranu-001/output/github-contribution-grid-snake-dark.svg"/>
 
----
+<source media="(prefers-color-scheme: light)"
+srcset="https://raw.githubusercontent.com/ranu-001/ranu-001/output/github-contribution-grid-snake.svg"/>
 
-## 🌱 Backend Development
+<img alt="GitHub contribution snake animation"
+src="https://raw.githubusercontent.com/ranu-001/ranu-001/output/github-contribution-grid-snake.svg"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,maven" />
-</p>
-
----
-
-## 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
----
-
-## ☁️ Cloud & DevOps
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,jenkins,linux,git,github,bash" />
-</p>
-
----
-
-## 🧰 Tools & IDEs
-
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,eclipse,idea,postman" />
-</p>
-
----
-
-## 💻 Operating Systems
-
-<p>
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" />
-</p>
-
-</div>
----
-
-# ☁️ Cloud Skills
-
-✅ Amazon EC2
-
-✅ IAM
-
-✅ VPC
-
-✅ Security Groups
-
-✅ Auto Scaling
-
-✅ Elastic Load Balancer
-
-✅ Cloud Deployment
-
----
-
-# ⚙️ DevOps Skills
-
-✔ Git
-
-✔ GitHub
-
-✔ Maven
-
-✔ Jenkins
-
-✔ Docker
-
-✔ Linux
-
-✔ CI/CD Pipelines
-
-✔ Shell Scripting
-
----
-
-# 💻 Development Skills
-
-✔ Java
-
-✔ Spring Boot
-
-✔ REST APIs
-
-✔ HTML
-
-✔ CSS
-
-✔ JavaScript
-
-✔ JDBC
-
-✔ Hibernate
-
-✔ MySQL
-
----
-
-# 📚 Learning Never Stops
-
-> "The beautiful thing about technology is that there is always something new to learn."
----
-
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ranu-001&theme=tokyonight&hide_border=true"/>
+</picture>
 
 </div>
 
 ---
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ranu-001&theme=tokyo-night&hide_border=true"/>
-
-</div>
----
-
-# 📅 Contribution Calendar
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/409EFF/ranu-001" />
-
-</div>
-
----
-
-# 📌 Profile Summary
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ranu-001&theme=tokyonight"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ranu-001&theme=tokyonight"/>
-
-</div>
----
-
-# 🚀 GitHub Highlights
-
-⭐ Open Source Enthusiast
-
-💻 Passionate Java Developer
-
-☁️ Cloud & DevOps Learner
-
-⚙️ CI/CD Automation Explorer
-
-🐳 Docker Enthusiast
-
-🚀 AWS Practitioner
-
-🌱 Continuous Learner
----
-
-# 🚀 Featured Projects
-
-## 🎟️ BookMyTicket – Online Ticket Booking System
-
-> **Tech Stack:** Java • Spring Boot • Hibernate • MySQL • HTML • CSS • JavaScript
-
-✔ Secure User Authentication & Authorization
-
-✔ Ticket Booking & Cancellation
-
-✔ Seat Selection Module
-
-✔ REST API Integration
-
-✔ Responsive User Interface
-
-🔗 Repository:
-https://github.com/ranu-001/BookMyTicket
-
----
-
-## ⚙️ Jenkins CI/CD Pipeline
-
-> **Tech Stack:** Jenkins • GitHub • Maven • Linux
-
-✔ Created Declarative Pipelines
-
-✔ GitHub Webhook Integration
-
-✔ Automated Maven Builds
-
-✔ Build Notifications
-
-✔ CI/CD Workflow Automation
-
-🔗 Repository:
-https://github.com/ranu00-1/jenkins_task
-
----
-
-## ☁️ AWS Infrastructure & Deployment
-
-> **Services Used**
-
-✔ EC2
-
-✔ IAM
-
-✔ VPC
-
-✔ Auto Scaling
-
-✔ Elastic Load Balancer
-
-✔ Security Groups
-
-✔ Linux Server Configuration
-
----
-# 💼 Internship
-
-### Java Full Stack Developer Intern
-
-✔ Developed Java Full Stack Applications
-
-✔ Worked with Spring Boot
-
-✔ Designed REST APIs
-
-✔ Database Integration
-
-✔ Version Control using Git & GitHub
-
-
-# 🏆 Achievements
-
-🚀 Built multiple Full Stack and DevOps projects
-
-⚙️ Hands-on experience with CI/CD using Jenkins
-
-☁️ Experience deploying applications on AWS
-
-💻 Strong foundation in Java and Spring Boot
-
-# 💡 My Philosophy
-
-> **"Every project I build is an opportunity to learn, improve, and become a better engineer."**
-
 
 # 🌐 Let's Connect
 
@@ -356,49 +220,12 @@ https://github.com/ranu00-1/jenkins_task
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</div>
+<br><br>
 
----
+**Development | Automation | Infrastructure | Observability**
 
-# 🤝 Open to Opportunities
+<br>
 
-💼 DevOps Engineer
-
-☁️ Cloud Engineer
-
-⚙️ CI/CD Engineer
-
-💻 Java Full Stack Developer
-
-🚀 Software Engineer
-
----
-
-# 💬 Quote I Believe In
-
-<div align="center">
-
-### ⭐ "Continuous learning, consistent practice, and automation are the keys to becoming a great DevOps Engineer."
-
-</div>
-
-
-# ☕ Thanks for Visiting
-
-<div align="center">
-
-⭐ If you like my projects, don't forget to **Star** them!
-
-🤝 Let's learn, build, and grow together.
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
-
-### 🚀 Happy Coding & Happy Automating!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer"/>
 
 </div>
